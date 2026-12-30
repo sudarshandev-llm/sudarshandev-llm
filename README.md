@@ -40,12 +40,6 @@ I build reliable AI systems, student productivity tools, and interactive browser
 
 ---
 
-## What I'm Learning
-
-_To be added by Sudarshan Hadmode._
-
----
-
 ## Contact
 
 - **Portfolio:** [sudarshandev-llm.github.io/sudarshan-portfolio](https://sudarshandev-llm.github.io/sudarshan-portfolio/)
