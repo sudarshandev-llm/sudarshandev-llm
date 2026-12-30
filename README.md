@@ -8,6 +8,8 @@ I build reliable AI systems, student productivity tools, and interactive browser
 [![Team Alum](https://img.shields.io/badge/Team_Alum-team--alum.vercel.app-2563eb?style=flat-square)](https://team-alum.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sudarshan--hadmode-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sudarshan-hadmode)
 [![Email](https://img.shields.io/badge/Email-sudarshan.deve%40gmail.com-dc2626?style=flat-square&logo=gmail&logoColor=white)](mailto:sudarshan.deve@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/sudarshandev-llm?label=Followers&style=flat-square&color=18181b&logo=github)](https://github.com/sudarshandev-llm)
+![Profile Views](https://komarev.com/ghpvc/?username=sudarshandev-llm&color=6C63FF&style=flat-square)
 
 ---
 
@@ -37,6 +39,18 @@ I build reliable AI systems, student productivity tools, and interactive browser
 - **Backend & Data:** Python, FastAPI, SQLite (WAL), PostgreSQL (Supabase + Row Level Security), Node.js, Express, Prisma, BullMQ, Redis
 - **Frontend & Graphics:** TypeScript, JavaScript, React, Next.js 14, Vite, Tailwind CSS, HTML5 Canvas 2D, Three.js, Matter.js, Web Audio API
 - **Tooling & Deployment:** Git, GitHub Actions, Docker, Turborepo, Vercel
+
+---
+
+## GitHub Activity & Analytics
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sudarshandev-llm&theme=tokyonight&hide_border=true" alt="GitHub Streak and Contributions for sudarshandev-llm" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sudarshandev-llm&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph for sudarshandev-llm" width="100%" />
+</div>
 
 ---
 
